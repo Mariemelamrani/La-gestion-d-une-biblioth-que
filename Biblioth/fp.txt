@@ -1,0 +1,9 @@
+Linux		Marcel		Box		Science		Anglais		1990		200.00		9
+Momo		Micha		Box		Science		Anglais		1987		123.00		13
+ss		rzg		GRG		ERH		THR		1999		20.00		0
+mariem		zef		zeg		erzg		rg		1234		140.00		0
+sara		reg		reg		trht		htrh		1000		99.00		0
+THTR		TRH		TRH		HRTH		TRH		1290		10.00		0
+ha		edfr		f'tg		gt(h		crtv		1999		19.00		0
+YOUI		YGYUU		UTIUIU		YUGYUI		FUI		2345		78.00		0
+ETHT		ETHRS		TESH		ETH		ETH		1999		34.00		0

@@ -1,0 +1,3 @@
+Vous avez le droit d'emprunter en plus 3 livres.
+Il faut laisser votre carte d'etudiant pendant l'emprunt de livre.
+vous devez renter le livre apres 10 jours au maximum.

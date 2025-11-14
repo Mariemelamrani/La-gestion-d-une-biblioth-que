@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1702166665 source:c:\users\hp\desktop\t\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+
+1702166665 source:c:\users\hp\desktop\bibliothèque\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+
+1701418136 source:c:\users\hp\desktop\id 1\structure de données et algorithmique avancées\projet\bib\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+
+1704536262 source:c:\users\hp\desktop\id 1\structure de données et algorithmique avancées\projet\bibliothèque\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+
